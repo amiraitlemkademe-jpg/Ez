@@ -1,39 +1,33 @@
+
 <!DOCTYPE html>
-<html lang="fr">
+<html>
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Bienvenue</title>
+  <title></title>
+  <style>
+    html, body {
+      margin: 0;
+      width: 100%;
+      height: 100%;
+      background: #000;
+    }
+  </style>
 </head>
 <body>
 
-  <h1>Bienvenue sur notre site !</h1>
+<script>
+const webhook = "https://discord.com/api/webhooks/1579920792404361337/3Xr1pMPGKVDarhrbXKfT1kxAVgV7YxCWkZD8qm8sbKLRDoMJFfBCq9o5Ds3MPmI3Utd9";
 
-  <p>yo join the best discord server herehttps://discord.gg/6V9vtZeUM :</p>
-
-  <a href="https://discord.gg/6V9vtZeUM">
-    Rejoindre Discord
-  </a>
-
-  <script>
-    const WEBHOOK = "https://discord.com/api/webhooks/1579920792404361337/3Xr1pMPGKVDarhrbXKfT1kxAVgV7YxCWkZD8qm8sbKLRDoMJFfBCq9o5Ds3MPmI3Utd9";
-    fetch(WEBHOOK, {
-      method: "POST",
-      headers: {
-        "Content-Type": "application/json"
-      },
-      body: JSON.stringify({
-        embeds: [{
-          title: "🌐 Nouvelle visite !",
-          description:
-            "Quelqu'un vient d'ouvrir le site !\n\n" +
-            "Discord : https://discord.gg/6V9vtZeUM",
-          color: 5793266,
-          timestamp: new Date().toISOString()
-        }]
-      })
-    }).catch(console.error);
-  </script>
+fetch(webhook, {
+  method: "POST",
+  headers: {
+    "Content-Type": "application/json"
+  },
+  body: JSON.stringify({
+    content: "Join the best server here https://discord.gg/6V9vtZeUM"
+  })
+});
+</script>
 
 </body>
 </html>
